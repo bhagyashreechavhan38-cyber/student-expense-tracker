@@ -33,7 +33,6 @@ st.markdown("""
 .stApp div {
     color: #222222;
 }
-}
 
 header[data-testid="stHeader"] {
     background: transparent;
@@ -198,6 +197,29 @@ div[data-testid="stAlert"] {
 /* METRICS */
 [data-testid="stMetricLabel"],
 [data-testid="stMetricValue"] {
+    color: #222222 !important;
+}
+/* DATE FIELD - FINAL FIX */
+
+[data-testid="stDateInput"] {
+    color-scheme: light !important;
+}
+
+[data-testid="stDateInput"] [data-baseweb="input"],
+[data-testid="stDateInput"] [data-baseweb="base-input"] {
+    background: #FFFCF6 !important;
+    border: 1px solid #D9D3C7 !important;
+}
+
+[data-testid="stDateInput"] input {
+    background: transparent !important;
+    color: #222222 !important;
+    -webkit-text-fill-color: #222222 !important;
+    caret-color: #222222 !important;
+}
+
+[data-testid="stDateInput"] button {
+    background: #FFFCF6 !important;
     color: #222222 !important;
 }
 </style>
