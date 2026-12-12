@@ -223,34 +223,6 @@ div[data-testid="stAlert"] {
     color: #222222 !important;
 }
 </style>
-/* FIX: STREAMLIT MESSAGE BOXES */
-[data-testid="stAlert"] {
-    background-color: #E8E6DA !important;
-    color: #222222 !important;
-    border: 1px solid #D9D3C7 !important;
-}
-
-[data-testid="stAlert"] *,
-[data-testid="stAlert"] p,
-[data-testid="stAlert"] span {
-    color: #222222 !important;
-    -webkit-text-fill-color: #222222 !important;
-}
-
-/* FIX: SUCCESS AND INFO MESSAGES */
-.stAlert {
-    background-color: #E8E6DA !important;
-    color: #222222 !important;
-}
-
-/* FIX: PROGRESS BAR */
-[data-testid="stProgress"] > div {
-    background-color: #E8E6DA !important;
-}
-
-[data-testid="stProgress"] div[role="progressbar"] {
-    background-color: #849477 !important;
-}
 """, unsafe_allow_html=True)
 
 
