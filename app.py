@@ -111,9 +111,20 @@ p, label, span {
 
 .stTextInput input,
 .stNumberInput input,
-.stSelectbox div[data-baseweb="select"] {
-    background: #FFFCF6;
+.stSelectbox div[data-baseweb="select"],
+.stDateInput input {
+    background: #FFFCF6 !important;
+    color: #222222 !important;
+    -webkit-text-fill-color: #222222 !important;
     border-radius: 10px;
+}
+
+/* Date picker styling */
+[data-testid="stDateInput"] input {
+    background-color: #FFFCF6 !important;
+    color: #222222 !important;
+    -webkit-text-fill-color: #222222 !important;
+    border: 1px solid #D9D3C7 !important;
 }
 
 div[data-testid="stDataFrame"] {
