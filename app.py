@@ -144,7 +144,62 @@ div[data-testid="stAlert"] {
 .stCaption {
     color: #898577;
 }
+/* GLOBAL LIGHT THEME */
+.stApp {
+    background-color: #F5F1E9 !important;
+    color: #222222 !important;
+    color-scheme: light !important;
+}
 
+/* ALL INPUT FIELDS */
+.stApp input,
+.stApp textarea {
+    background-color: #FFFCF6 !important;
+    color: #222222 !important;
+    -webkit-text-fill-color: #222222 !important;
+    border-color: #D9D3C7 !important;
+}
+
+/* DATE INPUT */
+[data-testid="stDateInput"],
+[data-testid="stDateInput"] div[data-baseweb="input"] {
+    background-color: #FFFCF6 !important;
+    color: #222222 !important;
+    color-scheme: light !important;
+}
+
+[data-testid="stDateInput"] input {
+    background-color: #FFFCF6 !important;
+    color: #222222 !important;
+    -webkit-text-fill-color: #222222 !important;
+}
+
+/* DROPDOWN */
+[data-baseweb="select"] > div {
+    background-color: #FFFCF6 !important;
+    color: #222222 !important;
+}
+
+[data-baseweb="select"] * {
+    color: #222222 !important;
+}
+
+/* LABELS */
+.stApp label {
+    color: #222222 !important;
+}
+
+/* BUTTONS */
+.stButton button,
+.stFormSubmitButton button {
+    color: #222222 !important;
+}
+
+/* METRICS */
+[data-testid="stMetricLabel"],
+[data-testid="stMetricValue"] {
+    color: #222222 !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
